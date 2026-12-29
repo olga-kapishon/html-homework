@@ -1,0 +1,18 @@
+body {
+    font-size: 24px;
+}
+.green {
+    color: blue;
+}
+.red {
+    color: red;
+}
+.green {
+    color: green;
+}
+p.italic {
+    font-style: italic;
+}
+p.bold {
+    font-weight: bold;
+}
